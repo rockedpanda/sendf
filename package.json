@@ -1,5 +1,5 @@
 {
-  "name": "sendf",
+  "name": "@rockedpanda/sendf",
   "version": "1.0.0",
   "description": "零依赖命令行文件传输小工具: 启动临时 HTTP 服务, 通过四位数字 URL 一次性下载或上传覆盖文件, 成功后自动退出",
   "main": "send_file.js",
